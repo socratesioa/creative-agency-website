@@ -1,0 +1,126 @@
+@use "../abstracts" as *;
+@use "../base/typography" as typo;
+
+.projects {
+  position: relative;
+  color: $clr-body-text-light;
+  outline: none;
+}
+
+.projects::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: $clr-bg-dark;
+  z-index: -1;
+  pointer-events: none;
+  @include respond(medium, min) {
+    height: 352px;
+  }
+  @include respond(large, min) {
+    height: 528px;
+  }
+}
+
+.projects__inner {
+  @include respond(medium, min) {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+  }
+  @include respond(large, min) {
+    max-width: 1305px;
+    width: 100%;
+    margin-left: auto;
+    grid-template-columns: 380px 1fr;
+  }
+}
+
+.project__img-wrapper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  @include respond(medium, min) {
+    grid-row: 1;
+    grid-column: 2;
+  }
+}
+
+.project__img-wrapper img {
+  aspect-ratio: unset;
+  object-fit: cover;
+  object-position: center;
+  width: 100%;
+  height: 100%;
+}
+
+.project__img-text {
+  position: absolute;
+  width: 100%;
+  padding: 45px 40px;
+  text-align: right;
+  bottom: 0;
+  right: 0;
+  background: linear-gradient(hsla(0, 0%, 0%, 0), hsla(0, 0%, 0%, 0.75));
+}
+
+.project__control-wrapper {
+  padding: 64px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  @include respond(medium, min) {
+    padding: 0;
+  }
+}
+
+.project__contents {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  @include respond(medium, min) {
+    gap: 32px;
+    padding: 0;
+    grid-row: 1;
+    grid-column: 1;
+    position: absolute;
+    left: 0;
+    width: 390px;
+    height: 352px;
+    padding: 100px 70px 100px 40px;
+    background-color: $clr-bg-dark;
+    z-index: 1;
+  }
+  @include respond(large, min) {
+    gap: 51px;
+    position: relative;
+    width: 570px;
+    height: 528px;
+    padding: 152px 125px 152px 30px;
+  }
+}
+
+.project__contents::after {
+  @include respond(medium, min) {
+    content: "";
+    position: absolute;
+    width: 62px;
+    height: 28px;
+    background-image: url("../assets/desktop/bg-pattern-wavy-white.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    top: 126px;
+    right: -31px;
+    pointer-events: none;
+  }
+  @include respond(large, min) {
+    width: 134px;
+    height: 60px;
+    top: 186px;
+    right: -67px;
+  }
+}
+
+.control__buttons {
+  display: flex;
+  gap: 16px;
+}

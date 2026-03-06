@@ -1,0 +1,111 @@
+@use "../abstracts" as *;
+@use "../base/typography" as typo;
+
+.approach {
+  position: relative;
+  padding: 96px 24px;
+  color: $clr-body-text-light;
+  display: grid;
+  gap: 93px;
+  @include respond(medium, min) {
+    grid-template-columns: 320px 1fr;
+    gap: 0;
+    padding: 0;
+    margin-top: -120px;
+    z-index: 1;
+  }
+  @include respond(large, min) {
+    max-width: 1305px;
+    margin-left: auto;
+    grid-template-columns: 380px 1fr;
+    margin-top: -200px;
+  }
+}
+
+.approach::before {
+  content: "";
+  position: absolute;
+  background-color: $clr-accent;
+  inset: 0;
+  z-index: -1;
+  @include respond(medium, min) {
+    background-color: transparent;
+  }
+}
+
+.approach__text-inner {
+  @include respond(medium, min) {
+    width: 100%;
+    padding: 246px 10px 0 40px;
+    padding-left: 40px;
+    padding-top: 246px;
+    grid-column: 1;
+    grid-row: 1;
+    color: $clr-body-text-dark;
+  }
+  @include respond(large, min) {
+    padding-left: 30px;
+    padding-top: 400px;
+    max-width: 540px;
+    position: absolute;
+  }
+}
+
+.approach__content {
+  @include respond(medium, min) {
+    position: relative;
+    grid-column: 2;
+    grid-row: 1;
+    padding: 120px 40px 120px 43px;
+  }
+  @include respond(large, min) {
+    padding: 244px 106px 200px 0;
+  }
+}
+
+.approach__content::before {
+  @include respond(medium, min) {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: $clr-accent;
+    z-index: -1;
+  }
+}
+
+.approach__content ul {
+  list-style: none;
+  display: grid;
+  gap: 84px;
+  counter-reset: item;
+  @include respond(medium, min) {
+    max-width: 445px;
+    margin-left: auto;
+  }
+  @include respond(large, min) {
+    gap: 100px;
+  }
+}
+
+.approach__content ul li {
+  display: grid;
+  gap: 15px;
+  counter-increment: item;
+  position: relative;
+  @include respond(large, min) {
+    gap: 24px;
+  }
+}
+
+.approach__content ul li::before {
+  content: counter(item, decimal-leading-zero);
+  @include text-preset(typo.$typo-h1);
+  color: hsla(0, 0%, 100%, 0.25);
+  position: absolute;
+  left: -16px;
+  top: -44px;
+  pointer-events: none;
+  @include respond(large, min) {
+    left: -59px;
+  }
+}

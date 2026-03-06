@@ -1,0 +1,97 @@
+@use "../abstracts" as *;
+
+@import url("https://fonts.googleapis.com/css2?family=Commissioner:wght@100..900&display=swap");
+
+$font-body: "Commissioner", sans-serif;
+
+$typo-h1: (
+  family: $font-body,
+  size: 80px,
+  lineHeight: 1.1,
+  letterSpacing: 0,
+  weight: 800,
+);
+
+$typo-h1-mobile: (
+  family: $font-body,
+  size: 40px,
+  lineHeight: 1,
+  letterSpacing: 0,
+  weight: 800,
+);
+
+$typo-h2: (
+  family: $font-body,
+  size: 56px,
+  lineHeight: 1.15,
+  letterSpacing: 0,
+  weight: 800,
+);
+
+$typo-h2-mobile: (
+  family: $font-body,
+  size: 32px,
+  lineHeight: 1.25,
+  letterSpacing: 0,
+  weight: 800,
+);
+
+$typo-h3: (
+  family: $font-body,
+  size: 20px,
+  lineHeight: 1.6,
+  letterSpacing: 0,
+  weight: 800,
+);
+
+$typo-h3-mobile: (
+  family: $font-body,
+  size: 15px,
+  lineHeight: 1.66,
+  letterSpacing: 0,
+  weight: 800,
+);
+
+$typo-body: (
+  family: $font-body,
+  size: 20px,
+  lineHeight: 1.6,
+  letterSpacing: 0,
+  weight: 400,
+);
+
+$typo-body-mobile: (
+  family: $font-body,
+  size: 15px,
+  lineHeight: 1.66,
+  letterSpacing: 0,
+  weight: 400,
+);
+
+body {
+  @include text-preset($typo-body-mobile);
+  @include respond(large, min) {
+    @include text-preset($typo-body);
+  }
+}
+
+h1 {
+  @include text-preset($typo-h1-mobile);
+  @include respond(large, min) {
+    @include text-preset($typo-h1);
+  }
+}
+
+h2 {
+  @include text-preset($typo-h2-mobile);
+  @include respond(large, min) {
+    @include text-preset($typo-h2);
+  }
+}
+
+h3 {
+  @include text-preset($typo-h3-mobile);
+  @include respond(large, min) {
+    @include text-preset($typo-h3);
+  }
+}

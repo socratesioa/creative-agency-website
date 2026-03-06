@@ -1,0 +1,70 @@
+@use "../abstracts" as *;
+@use "../base/typography" as typo;
+
+.primary__nav {
+  display: none;
+  @include respond(medium, min) {
+    display: block;
+    background-color: $clr-accent;
+    grid-column: 6 / span 7;
+  }
+  @include respond(large, min) {
+    grid-column: 7 / span 6;
+    width: 705px;
+  }
+}
+
+.primary__nav.active {
+  display: block;
+  position: absolute;
+  top: 110px;
+  right: 24px;
+  z-index: 1;
+  background-color: $clr-bg-dark;
+  padding: 32px 26px 28px 26px;
+  outline: none;
+}
+
+.main__navigation {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  text-align: center;
+  @include respond(medium, min) {
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    text-align: left;
+    padding: 57px 40px 57px 33px;
+  }
+  @include respond(large, min) {
+    padding: 57px 0 57px 70px;
+    gap: 32px;
+  }
+}
+
+.nav__link {
+  color: $clr-body-text-light;
+  font-size: 18px;
+  line-height: 32px;
+  text-decoration: none;
+  @include respond(medium, min) {
+    font-size: 15px;
+    transition: font-weight 0.3s ease;
+  }
+  @include respond(large, min) {
+    font-size: 16px;
+  }
+}
+
+.nav__link:hover {
+  @include respond(medium, min) {
+    font-weight: 700;
+  }
+}
+
+.nav__link:focus-visible {
+  outline-offset: 4px;
+  outline: 2px solid $clr-body-text-light;
+}

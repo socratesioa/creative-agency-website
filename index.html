@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/main.css" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Creative single page site</title>
+  </head>
+  <body>
+    <div class="site__wrapper">
+      <header>
+        <div class="header__container">
+          <img
+            src="./assets/desktop/logo.svg"
+            class="header__logo"
+            alt="Creative Logo"
+            width="161"
+            height="30"
+            loading="eager"
+            decoding="async"
+          />
+          <button
+            type="button"
+            id="menuToggle"
+            class="hamburger"
+            aria-label="Open Navigation Menu"
+            aria-expanded="false"
+            aria-controls="primaryNav"
+          >
+            <img
+              src="./assets/mobile/icon-hamburger.svg"
+              alt=""
+              loading="eager"
+              decoding="async"
+            />
+          </button>
+          <nav id="primaryNav" class="primary__nav" aria-label="Primary">
+            <ul class="main__navigation">
+              <li>
+                <a href="#" class="nav__link">About</a>
+              </li>
+              <li>
+                <a href="#" class="nav__link">Service</a>
+              </li>
+              <li>
+                <a href="#" class="nav__link">Projects</a>
+              </li>
+              <li>
+                <a href="#" class="btn__2">Schedule a call</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+      <main>
+        <section id="hero" class="hero" aria-labelledby="hero-heading">
+          <picture>
+            <source
+              srcset="./assets/desktop/image-hero.jpg"
+              media="(min-width: 1200px)"
+            />
+            <source
+              srcset="./assets/tablet/image-hero.jpg"
+              media="(min-width: 768px)"
+            />
+            <img
+              src="./assets/mobile/image-hero.jpg"
+              class="hero__img"
+              alt="Two men at an office working on their computers"
+              width="375"
+              height="200"
+              loading="eager"
+              decoding="async"
+            />
+          </picture>
+          <div class="hero__content">
+            <div class="hero__text">
+              <h1 id="hero-heading">
+                <span class="break-hero">Branding & </span
+                ><span class="break-hero">website design</span> agency
+              </h1>
+              <p>
+                We specialize in visual storytelling by creating cohesive brand
+                and website design solutions for small businesses, giving
+                lasting impressions to audiences in a digital world.
+              </p>
+            </div>
+            <a href="#" class="btn__1 cta-btn">Learn more</a>
+          </div>
+        </section>
+        <section
+          id="strategic"
+          class="strategic"
+          aria-labelledby="strategic-heading"
+        >
+          <picture class="strategic__img">
+            <source
+              srcset="./assets/desktop/image-strategic.jpg"
+              media="(min-width: 1200px)"
+            />
+            <source
+              srcset="./assets/tablet/image-strategic.jpg"
+              media="(min-width: 768px)"
+            />
+            <img
+              src="./assets/mobile/image-strategic.jpg"
+              alt="A designers work desk with a sketching pad, laptop, mobile phone and coffee"
+              width="375"
+              height="200"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
+          <div class="strategic__content">
+            <div class="strategic__text">
+              <h2 id="strategic-heading">
+                <span class="highlight">Design</span> is
+                <span class="break">strategic.</span>
+              </h2>
+              <p>
+                "A well-crafted design strategy consistently produces desired
+                outcomes and brand awareness. We are firm believers that success
+                lies in creative collaboration with our clients."
+              </p>
+            </div>
+            <a href="#" class="btn__3">Schedule a call</a>
+          </div>
+        </section>
+        <section
+          id="approach"
+          class="approach"
+          aria-labelledby="approach-heading"
+        >
+          <div class="approach__text-inner">
+            <h2 id="approach-heading">
+              Our approach for creating a winning brand
+            </h2>
+          </div>
+          <div class="approach__content">
+            <ul>
+              <li>
+                <h3 class="approach__heading">Brand strategy</h3>
+                <p>
+                  Brand strategy is critical for long-term success. Outshining
+                  competitors and capturing the target audience are key.
+                </p>
+              </li>
+              <li>
+                <h3 class="approach__heading">Brand design</h3>
+                <p>
+                  Keeping the brand design unique and meaningful helps in
+                  communicating the brand’s timeless value effectively.
+                </p>
+              </li>
+              <li>
+                <h3 class="approach__heading">Web design</h3>
+                <p>
+                  A beautifully crafted website is the best tool for brand
+                  awareness, and ultimately results in increased revenues.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section
+          id="projects"
+          class="projects"
+          tabindex="0"
+          aria-labelledby="projects-heading"
+        >
+          <h2 id="projects-heading" class="visually__hidden">
+            Featured Projects
+          </h2>
+          <div class="projects__inner">
+            <div class="project__img-wrapper">
+              <picture class="project__img">
+                <source
+                  srcset="./assets/desktop/image-slide-1.jpg"
+                  media="(min-width: 1200px)"
+                />
+                <source
+                  srcset="./assets/tablet/image-slide-1.jpg"
+                  media="(min-width: 768px)"
+                />
+                <img
+                  src="./assets/mobile/image-slide-1.jpg"
+                  alt="Inner pages of a product theory book"
+                  width="375"
+                  height="404"
+                  decoding="async"
+                />
+              </picture>
+              <div class="project__img-text">
+                <h3>Lean Product Roadmap</h3>
+                <p>2019 Project</p>
+              </div>
+            </div>
+            <div class="project__control-wrapper">
+              <div class="project__contents">
+                <h2 aria-live="polite">Brand naming & guidelines</h2>
+                <div class="control__buttons">
+                  <button
+                    type="button"
+                    class="control__btn back__btn"
+                    aria-label="View previous project"
+                  >
+                    <svg
+                      width="40"
+                      height="40"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <g
+                        transform="matrix(-1 0 0 1 40 0)"
+                        stroke="currentColor"
+                        fill="none"
+                        fill-rule="evenodd"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <circle cx="20" cy="20" r="19.5" />
+                        <path stroke-width="2" d="M17.5 15l5 5-5 5" />
+                      </g>
+                    </svg>
+                  </button>
+                  <button
+                    type="button"
+                    class="control__btn forward__btn"
+                    aria-label="View next project"
+                  >
+                    <svg
+                      width="40"
+                      height="40"
+                      viewBox="0 0 40 40"
+                      xmlns="http://www.w3.org/2000/svg"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <g stroke="currentColor" fill="none" fill-rule="evenodd">
+                        <circle cx="20" cy="20" r="19.5" />
+                        <path stroke-width="2" d="M17.5 15l5 5-5 5" />
+                      </g>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <div class="footer__container">
+          <h2>Let's build something great together.</h2>
+          <a href="#" class="btn__1 schedule-btn">Schedule a Call</a>
+        </div>
+      </footer>
+    </div>
+    <script src="./main.js"></script>
+  </body>
+</html>

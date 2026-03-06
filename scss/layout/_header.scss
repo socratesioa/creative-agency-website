@@ -1,0 +1,40 @@
+@use "../abstracts" as *;
+@use "../base/typography" as typo;
+
+header {
+  padding: 40px 24px;
+  position: relative;
+  z-index: 0;
+  @include respond(medium, min) {
+    padding: 0;
+  }
+}
+
+.header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  @include respond(medium, min) {
+    display: grid;
+    justify-content: start;
+    align-items: center;
+    grid-template-columns: repeat(12, 1fr);
+  }
+  @include respond(large, min) {
+    max-width: 1305px;
+    width: 100%;
+    margin-left: auto;
+    padding-left: 30px;
+  }
+}
+
+.header__logo {
+  @include respond(medium, min) {
+    grid-column: 1 / span 5;
+    margin-left: 40px;
+  }
+  @include respond(large, min) {
+    grid-column: 1 / span 6;
+    margin-left: 0;
+  }
+}

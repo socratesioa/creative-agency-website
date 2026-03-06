@@ -1,0 +1,72 @@
+@use "../abstracts" as *;
+@use "../base/typography" as typo;
+
+.hero {
+  display: grid;
+  gap: 56px;
+  margin-bottom: 96px;
+  @include respond(medium, min) {
+    grid-template-columns: repeat(12, 1fr);
+    gap: 0;
+    width: 100%;
+    align-items: center;
+    margin-bottom: 0;
+  }
+  @include respond(large, min) {
+    max-width: 1305px;
+    margin-left: auto;
+    padding-left: 30px;
+  }
+}
+
+.break-hero {
+  display: block;
+}
+
+.hero__img {
+  width: 100%;
+  height: auto;
+  @include respond(medium, min) {
+    aspect-ratio: 438 / 606;
+  }
+  @include respond(large, min) {
+    aspect-ratio: 895 / 800;
+  }
+}
+
+.hero picture {
+  @include respond(medium, min) {
+    grid-column: 6 / span 7;
+    grid-row: 1;
+    z-index: 1;
+  }
+  @include respond(large, min) {
+    grid-column: 5 / span 8;
+  }
+}
+
+.hero__content {
+  display: grid;
+  justify-items: start;
+  gap: 40px;
+  padding: 0 24px;
+  @include respond(medium, min) {
+    grid-column: 1 / span 7;
+    grid-row: 1;
+    z-index: 2;
+    padding: 0;
+    margin-left: 40px;
+  }
+  @include respond(large, min) {
+    grid-column: 1 / span 7;
+    margin-left: 0;
+  }
+}
+
+.hero__text {
+  display: grid;
+  gap: 15px;
+  @include respond(large, min) {
+    max-width: 600px;
+  }
+}
